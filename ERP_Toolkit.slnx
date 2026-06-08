@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ERP_Toolkit.Application/ERP_Toolkit.Application.csproj" />
+  <Project Path="ERP_Toolkit.Domain/ERP_Toolkit.Domain.csproj" />
+  <Project Path="ERP_Toolkit.Infrastructure/ERP_Toolkit.Infrastructure.csproj" />
+  <Project Path="ERP_Toolkit/ERP_Toolkit.csproj" />
+</Solution>
